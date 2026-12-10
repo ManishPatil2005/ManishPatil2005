@@ -1,4 +1,4 @@
-<!-- Banner Header (Repo-hosted SVG for 100% reliable rendering) -->
+<!-- Banner Header -->
 <div align="center">
   <img src="./banner.svg" width="100%" alt="Manish Patil Banner" />
 </div>
@@ -8,7 +8,7 @@
 <!-- Dynamic Typing Subtitle -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Cloud+Native+%E2%80%A2+Zero+Trust+(ZTA)+%E2%80%A2+Grounded+AI;AWS+%E2%80%A2+Kubernetes+%E2%80%A2+Docker+%E2%80%A2+RAG+%E2%80%A2+Systems;B.Tech+CSE+Honors+%7C+Hackathon+Builder+%7C+SIH26182" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Cloud+Native+%E2%80%A2+Zero+Trust+(ZTA)+%E2%80%A2+Grounded+AI;AWS+%E2%80%A2+Kubernetes+%E2%80%A2+Docker+%E2%80%A2+RAG+%E2%80%A2+Systems;B.Tech+CSE+Honors+%7C+Hackathon+Builder+%7C+SIH26182" alt="Typing SVG" />
   </a>
 </div>
 
@@ -29,18 +29,22 @@
 
 ### 🧑‍💻 About Me
 
-```yaml
-name: Manish Patil
-education: B.Tech in Computer Science & Engineering (Honors)
-focus:
-  - Cloud Native Security & Zero Trust Architecture (ZTA)
-  - Grounded RAG & AI Agents for Codebase / Security Auditing
-  - Systems Programming, Blockchain Forensics & Defensive Security
-currently_building:
-  - CloudSec-RAG (Anti-hallucination multi-cloud patching & attack path engine)
-  - AegisKernel (Zero-trust systems & security kernel tooling)
-  - Active Cloud Guard (Honors research on evidence-linked cloud OSS auditing)
-```
+<table>
+  <tr>
+    <td width="165" align="center" valign="middle">
+      <img src="./avatar.jpg" width="145" alt="Manish Patil" />
+    </td>
+    <td valign="middle">
+      <b>Manish Patil</b> — <i>B.Tech in Computer Science &amp; Engineering (Honors)</i>
+      <br/><br/>
+      <ul>
+        <li><b>Cloud Native &amp; Zero Trust (ZTA):</b> Designing least-privilege, policy-enforced cloud architectures on AWS &amp; Kubernetes.</li>
+        <li><b>Grounded AI &amp; Security Tooling:</b> Building anti-hallucination RAG engines and automated codebase/cloud auditing pipelines.</li>
+        <li><b>Systems &amp; Forensics:</b> Low-level kernel security tooling (<code>Python</code>, <code>Rust</code>, <code>C</code>) and blockchain VASP attribution.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
