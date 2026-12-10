@@ -8,7 +8,7 @@
 <!-- Dynamic Typing Subtitle -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Grounded+AI+%26+Cloud+Security+Systems;Terraform+%E2%80%A2+AWS+%E2%80%A2+RAG+%E2%80%A2+Kubernetes+%E2%80%A2+Systems;B.Tech+CSE+Honors+%7C+Hackathon+Builder+%7C+SIH26182" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Cloud+Native+%E2%80%A2+Zero+Trust+(ZTA)+%E2%80%A2+Grounded+AI;AWS+%E2%80%A2+Kubernetes+%E2%80%A2+Docker+%E2%80%A2+RAG+%E2%80%A2+Systems;B.Tech+CSE+Honors+%7C+Hackathon+Builder+%7C+SIH26182" alt="Typing SVG" />
   </a>
 </div>
 
@@ -33,12 +33,12 @@
 name: Manish Patil
 education: B.Tech in Computer Science & Engineering (Honors)
 focus:
-  - Cloud Security & Multi-Cloud Architecture (AWS, Terraform, IaC)
+  - Cloud Native Security & Zero Trust Architecture (ZTA)
   - Grounded RAG & AI Agents for Codebase / Security Auditing
   - Systems Programming, Blockchain Forensics & Defensive Security
 currently_building:
   - CloudSec-RAG (Anti-hallucination multi-cloud patching & attack path engine)
-  - AegisKernel (Systems & security kernel tooling)
+  - AegisKernel (Zero-trust systems & security kernel tooling)
   - Active Cloud Guard (Honors research on evidence-linked cloud OSS auditing)
 ```
 
@@ -48,18 +48,22 @@ currently_building:
 
 <div align="center">
 
-**Languages & Systems**
+**Cloud Native, Zero Trust & Infrastructure**
 <br/>
+<img src="https://img.shields.io/badge/Cloud%20Native-0f172a?style=for-the-badge&logo=cncf&logoColor=38bdf8" alt="Cloud Native" />
+<img src="https://img.shields.io/badge/Zero%20Trust%20(ZTA)-0f172a?style=for-the-badge&logo=cloudflare&logoColor=38bdf8" alt="Zero Trust Architecture" />
+<img src="https://img.shields.io/badge/DevSecOps-0f172a?style=for-the-badge&logo=shield&logoColor=38bdf8" alt="DevSecOps" />
+<br/><br/>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,rust,c,bash,html,css&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,vercel&theme=dark" alt="Cloud & DevOps" />
 </a>
 
 <br/><br/>
 
-**Cloud, DevSecOps & Infrastructure**
+**Languages & Systems**
 <br/>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,linux,git,github,vercel&theme=dark" alt="Cloud & DevOps" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,rust,c,bash,html,css&theme=dark" alt="Languages" />
 </a>
 
 <br/><br/>
@@ -74,15 +78,20 @@ currently_building:
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Projects & Live Deployments
 
 | Project | What It Does | Stack | Live |
 | :--- | :--- | :--- | :---: |
-| [**CloudSec-RAG**](https://github.com/ManishPatil2005/cloudsec-rag) | Grounded multi-cloud AI security & anti-hallucination patching engine with reachability verification and toxic attack path discovery | `Python` `RAG` `Docker` | [Demo](https://cloudsec-rag.vercel.app) |
-| [**AegisKernel**](https://github.com/ManishPatil2005/AegisKernel) | Systems & security kernel project spanning low-level tooling and web telemetry | `Python` `Rust` `C` `TypeScript` | [Demo](https://aegis-kernel-chi.vercel.app) |
-| [**SIH26182 VASP Attribution**](https://github.com/ManishPatil2005/sih26182-vasp-attribution) | Automated attribution of unknown crypto wallets to nearest VASPs via blockchain intelligence APIs *(Ministry of Home Affairs / I4C)* | `Python` `TypeScript` `Docker` | [Demo](https://sih26182-vasp-attribution.vercel.app) |
-| [**AWS VPC Peering Architecture**](https://github.com/ManishPatil2005/aws-vpc-peering-architecture) | Secure private connectivity case study with Terraform IaC, CloudFormation & 99.2/100 Bar-Raiser audit | `Terraform` `AWS` `CloudFormation` | [Demo](https://aws-vpc-peering-architecture.vercel.app) |
-| [**Active Cloud Guard**](https://github.com/ManishPatil2005/active-cloud-guard-honors) | Honors research on evidence-linked cloud OSS configuration auditing, local RAG, and controlled staging verification | `Python` `HCL` `Local RAG` | — |
+| [**CloudSec-RAG**](https://github.com/ManishPatil2005/cloudsec-rag) | Grounded multi-cloud AI security & anti-hallucination patching engine with reachability verification and toxic attack path discovery | `Python` `RAG` `Docker` | [**Live**](https://cloudsec-rag.vercel.app) |
+| [**AegisKernel**](https://github.com/ManishPatil2005/AegisKernel) | Systems & security kernel project spanning low-level tooling and web telemetry | `Python` `Rust` `C` `TypeScript` | [**Live**](https://aegis-kernel-iota.vercel.app) |
+| [**AccessGuard**](https://github.com/ManishPatil2005/accessguard) | Zero Trust Architecture (ZTA) access control & security policy enforcement platform | `Python` `ZTA` `Docker` | [**Live**](https://accessguard-blush.vercel.app) |
+| [**SIH26182 VASP Attribution**](https://github.com/ManishPatil2005/sih26182-vasp-attribution) | Automated attribution of unknown crypto wallets to nearest VASPs via blockchain intelligence APIs *(Ministry of Home Affairs / I4C)* | `Python` `TypeScript` `Docker` | [**Live**](https://sih26182-vasp-attribution.vercel.app) |
+| [**AWS VPC Peering Architecture**](https://github.com/ManishPatil2005/aws-vpc-peering-architecture) | Secure private connectivity case study with CloudFormation, private routing & 99.2/100 Bar-Raiser audit | `AWS` `CloudFormation` `Cloud Native` | [**Live**](https://aws-vpc-peering-architecture.vercel.app) |
+| [**Phishing URL Awareness**](https://github.com/ManishPatil2005/phishing-url-awareness) | Static URL analysis & RFC 3986 phishing warning detector for defensive security education | `TypeScript` `Python` `InfoSec` | [**Live**](https://phishing-url-awareness-olive.vercel.app) |
+| [**AlphaPulse Stock Scanner**](https://github.com/ManishPatil2005/alphapulse-stock-scanner) | Real-time equity & market scanner with interactive analytics dashboard | `Python` `JavaScript` `Docker` | [**Live**](https://alphapulse-stock-scanner.vercel.app) |
+| [**City Wallet MVP**](https://github.com/ManishPatil2005/city-wallet-mvp) | Digital city wallet & smart transaction MVP web application | `JavaScript` `HTML` `CSS` | [**Live**](https://city-wallet-mvp.vercel.app) |
+| [**AURUM**](https://github.com/ManishPatil2005/AURUM) | Adaptive Unified Routing for Urgent Medicine | `JavaScript` `Cloud Native` | [**Live**](https://aurum-omega-rose.vercel.app) |
+| [**Active Cloud Guard**](https://github.com/ManishPatil2005/active-cloud-guard-honors) | Honors research on evidence-linked cloud OSS configuration auditing, local RAG, and controlled staging verification | `Python` `Local RAG` `Cloud Native` | — |
 | [**Codebase Intelligence Agent**](https://github.com/ManishPatil2005/geca-hackathon-codebase-intelligence-agent) | AI-powered agent for rapid developer onboarding into large repositories *(GECA Hackathon)* | `Python` `FastAPI` `Kubernetes` | — |
 
 ---
