@@ -1,7 +1,9 @@
-<!-- Banner Header -->
+<!-- Banner Header (Repo-hosted SVG for 100% reliable rendering) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=Manish%20Patil&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=Cloud%20Security%20%E2%80%A2%20DevSecOps%20%E2%80%A2%20AI%20Systems&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Manish Patil Banner" />
+  <img src="./banner.svg" width="100%" alt="Manish Patil Banner" />
 </div>
+
+<br/>
 
 <!-- Dynamic Typing Subtitle -->
 <div align="center">
@@ -15,7 +17,7 @@
 <!-- Quick Badges -->
 <div align="center">
   <a href="https://github.com/ManishPatil2005?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-21-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-22%2B-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Repositories" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=ManishPatil2005&style=for-the-badge&color=0284c7&label=PROFILE+VIEWS" alt="Profile Views" />
   <a href="https://github.com/ManishPatil2005?tab=followers">
@@ -85,14 +87,7 @@ currently_building:
 
 ---
 
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ManishPatil2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="Manish's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManishPatil2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&langs_count=8" alt="Top Languages" />
-</div>
-
-<br/>
+### 📊 GitHub Streak & Activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ManishPatil2005&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
@@ -100,7 +95,16 @@ currently_building:
 
 ---
 
-<!-- Footer -->
+### 🔗 Connect
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="Footer" />
+  <a href="https://www.linkedin.com/in/manish-patil-b73b74283">
+    <img src="https://img.shields.io/badge/LinkedIn-Manish%20Patil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://orcid.org/0009-0006-2140-0419">
+    <img src="https://img.shields.io/badge/ORCID-0009--0006--2140--0419-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
+  </a>
+  <a href="https://github.com/ManishPatil2005">
+    <img src="https://img.shields.io/badge/GitHub-ManishPatil2005-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" />
+  </a>
 </div>
