@@ -1,6 +1,6 @@
-<!-- Banner Header -->
+<!-- Hero Dashboard Header (New filename bypasses CDN cache immediately) -->
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Manish Patil Banner" />
+  <img src="./hero.svg" width="100%" alt="Manish Patil Dashboard" />
 </div>
 
 <br/>
@@ -17,8 +17,9 @@
 <!-- Quick Badges -->
 <div align="center">
   <a href="https://github.com/ManishPatil2005?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-22%2B-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-24-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Repositories" />
   </a>
+  <img src="https://img.shields.io/badge/Live%20Deployments-9%20Vercel-0f172a?style=for-the-badge&logo=vercel&logoColor=22c55e" alt="Live Deployments" />
   <img src="https://komarev.com/ghpvc/?username=ManishPatil2005&style=for-the-badge&color=0284c7&label=PROFILE+VIEWS" alt="Profile Views" />
   <a href="https://github.com/ManishPatil2005?tab=followers">
     <img src="https://img.shields.io/github/followers/ManishPatil2005?style=for-the-badge&color=0f172a&labelColor=1e293b&logo=github&logoColor=38bdf8" alt="Followers" />
@@ -27,20 +28,25 @@
 
 ---
 
-### 🧑‍💻 About Me
+### ⚡ Engineering Dashboard
 
 <table>
   <tr>
-    <td width="165" align="center" valign="middle">
-      <img src="./avatar.jpg" width="145" alt="Manish Patil" />
-    </td>
-    <td valign="middle">
-      <b>Manish Patil</b> — <i>B.Tech in Computer Science &amp; Engineering (Honors)</i>
-      <br/><br/>
+    <td width="50%" valign="top">
+      <h4>🛡️ Core Focus</h4>
       <ul>
-        <li><b>Cloud Native &amp; Zero Trust (ZTA):</b> Designing least-privilege, policy-enforced cloud architectures on AWS &amp; Kubernetes.</li>
-        <li><b>Grounded AI &amp; Security Tooling:</b> Building anti-hallucination RAG engines and automated codebase/cloud auditing pipelines.</li>
-        <li><b>Systems &amp; Forensics:</b> Low-level kernel security tooling (<code>Python</code>, <code>Rust</code>, <code>C</code>) and blockchain VASP attribution.</li>
+        <li><b>Cloud Native &amp; Zero Trust (ZTA):</b> Least-privilege, policy-enforced architectures on AWS &amp; Kubernetes.</li>
+        <li><b>Grounded AI &amp; Security:</b> Anti-hallucination RAG engines with reachability verification &amp; attack-path discovery.</li>
+        <li><b>Systems &amp; Forensics:</b> Kernel security tooling (<code>Python</code>, <code>Rust</code>, <code>C</code>) &amp; crypto VASP attribution.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📡 Current Highlights</h4>
+      <ul>
+        <li><b>CloudSec-RAG:</b> Multi-cloud AI security &amp; patching engine (<i>B.Tech CSE Project</i>).</li>
+        <li><b>Active Cloud Guard:</b> Honors research on evidence-linked cloud OSS auditing.</li>
+        <li><b>SIH26182:</b> Blockchain intelligence VASP attribution (<i>MHA / I4C</i>).</li>
+        <li><b>GECA Hackathon:</b> Codebase Intelligence Agent for rapid repo onboarding.</li>
       </ul>
     </td>
   </tr>
