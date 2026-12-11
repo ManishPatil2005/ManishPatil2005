@@ -16,6 +16,9 @@
 
 <!-- Quick Badges -->
 <div align="center">
+  <a href="https://docs.google.com/document/d/1ElCJ1MbGsl3ovE4c8h68gYUksaPVwrjGUpzZVCon2xk/preview">
+    <img src="https://img.shields.io/badge/📄%20View%20Resume-Online-0284c7?style=for-the-badge&logo=googledocs&logoColor=white" alt="View Resume" />
+  </a>
   <a href="https://github.com/ManishPatil2005?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-24-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Repositories" />
   </a>
@@ -115,6 +118,9 @@
 ### 🔗 Connect
 
 <div align="center">
+  <a href="https://docs.google.com/document/d/1ElCJ1MbGsl3ovE4c8h68gYUksaPVwrjGUpzZVCon2xk/preview">
+    <img src="https://img.shields.io/badge/View%20Resume-Online-0284c7?style=for-the-badge&logo=googledocs&logoColor=white" alt="View Resume" />
+  </a>
   <a href="https://www.linkedin.com/in/manish-patil-b73b74283">
     <img src="https://img.shields.io/badge/LinkedIn-Manish%20Patil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
